@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+data/
+outputs/
+cache/
+*.log
+*.pid
+.DS_Store
+
